@@ -18,7 +18,7 @@ nav {
 }
 
 .logo {
-    color: #e50914; /* Rojo clásico pero elegante */
+    color: #e50914;
     font-weight: 800;
     font-size: 26px;
     letter-spacing: -1px;
@@ -45,8 +45,6 @@ nav {
 .menu span:hover {
     color: #e50914;
 }
-
-/* Imagen de portada */
 .portada {
     height: 65vh;
     background: linear-gradient(to top, #0f0f0f, transparent), 
@@ -72,8 +70,6 @@ nav {
     border-radius: 4px;
     cursor: pointer;
 }
-
-/* Cuadrícula de películas */
 .seccion { padding: 50px 5%; }
 
 .lista-peliculas {
@@ -111,3 +107,4 @@ nav {
 }
 
 .texto h3 { font-size: 18px; margin: 0; font-weight: 500; }
+
